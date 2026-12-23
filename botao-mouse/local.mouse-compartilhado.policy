@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD polkit Policy Configuration 1.0//EN" "http://www.freedesktop.org/software/polkit/policyconfig-1.dtd">
+<policyconfig>
+  <vendor>Mouse compartilhado</vendor>
+  <!-- Só confere a senha de quem está usando o PC. Não dá permissão de administrador a nada. -->
+  <action id="local.mouse-compartilhado.ligar">
+    <description>Ligar o mouse e o teclado compartilhados</description>
+    <message>Digite a senha deste PC para ligar o mouse e o teclado compartilhados</message>
+    <icon_name>input-mouse</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_self</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

@@ -1,0 +1,9 @@
+# Nada disto pode ir para o git: chaves, permissões guardadas, registros e o que os testes deixam.
+*.pem
+tls/
+trusted-clients
+trusted-servers
+Deskflow.state
+*.log
+*.log.*
+__pycache__/
